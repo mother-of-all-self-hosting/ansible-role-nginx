@@ -59,6 +59,7 @@
       loop:
         - "{{ nginx_base_path }}/env"
         - "{{ nginx_base_path }}/labels"
+        - "{{ nginx_config_path }}/nginx.conf"
         - "{{ devture_systemd_docker_base_systemd_path }}/{{ nginx_identifier }}.service"
 
 - name: Determine whether Nginx container is stale
