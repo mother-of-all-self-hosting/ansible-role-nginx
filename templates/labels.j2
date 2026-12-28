@@ -20,8 +20,8 @@ traefik.docker.network={{ nginx_container_labels_traefik_docker_network }}
 traefik.http.middlewares.{{ nginx_identifier }}-basic-auth.basicauth.users={{ nginx_container_labels_traefik_middleware_basic_auth_users }}
 {% endif %}
 
-{% if nginx_container_labels_traefik_compression_middleware_enabled %}
-{% set middlewares = middlewares + [nginx_container_labels_traefik_compression_middleware_name] %}
+{% if nginx_container_labels_traefik_middleware_compression_enabled %}
+{% set middlewares = middlewares + [nginx_container_labels_traefik_middleware_compression_name] %}
 {% endif %}
 
 {% if nginx_path_prefix != '/' %}
